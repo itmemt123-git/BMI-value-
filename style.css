@@ -1,0 +1,46 @@
+body{
+    margin:0;
+    padding:0;
+    background:#0f172a;
+    font-family:Arial,sans-serif;
+}
+
+.container{
+    width:350px;
+    margin:60px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,.3);
+}
+
+h1{
+    color:#2563eb;
+}
+
+input{
+    width:90%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid gray;
+    font-size:16px;
+}
+
+button{
+    width:95%;
+    padding:12px;
+    margin:8px 0;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+
+#bmi,#status{
+    margin-top:20px;
+}
